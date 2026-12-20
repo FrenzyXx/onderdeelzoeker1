@@ -1,104 +1,377 @@
-{
-  "Multicare X": {
-    "Netsnoer": "S6008847C",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "S6013406",
-    "Accu": "8214-3040C",
-    "ACP Paneel;": "S6013312E",
-    "Motor hoofdeinde Rechts Kolom": "S6018035",
-    "Motor hoofdeinde Links Kolom": "S6018034",
-    "Motor voeteneinde Kolom": "S6018048"
+[
+  {
+    "bed": "Ave 2",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
   },
-  "Multicare": {
-    "Netsnoer": "S6008847C",
-    "Accu": "8214-3040C",
-    "Handbediening": "S6012347B",
-    "Motor hoofdeinde Links": "S6009490A-ND",
-    "Motor hoofdeinde Rechts": "S6009491A-ND",
-    "Motor voeteneinde": "S6009491A-ND"
+  {
+    "bed": "Ave 2",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
   },
-  "Eleganza 1": {
-    "ACP Paneel": "S6010559E",
-    "Handbediening": "S6012347B",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN",
-    "Netsnoer": "S6010582B",
-    "accu": "8214-3040C"
+  {
+    "bed": "Ave 2",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
   },
-  "Eleganza 2": {
-    "Netsnoer": "INVULLEN",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN"
+  {
+    "bed": "Ave 2",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
   },
-  "Eleganza 4": {
-    "Netsnoer": "INVULLEN",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN"
+  {
+    "bed": "Ave 2",
+    "naam": "Netsnoer",
+    "nummer": "INVULLEN"
   },
-  "Eleganza 5": {
-    "Netsnoer": "S6008847F",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "ACp paneel": "S601883-ND",
-    "Accu": "8214-3040C",
-    "Motor hoofdeinde Rechts": "S6018034",
-    "Motor hoofdeinde inks": "S6018035",
-    "motor voeteneinde": "S6018048"
+  {
+    "bed": "Eleganza 1",
+    "naam": "Accu",
+    "nummer": "8214-3040C"
   },
-  "Essenza 300": {
-    "Netsnoer": "INVULLEN",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN"
+  {
+    "bed": "Eleganza 1",
+    "naam": "ACP Paneel",
+    "nummer": "S6010559E"
   },
-  "Ave 2": {
-    "Netsnoer": "INVULLEN",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN"
+  {
+    "bed": "Eleganza 1",
+    "naam": "Handbediening",
+    "nummer": "S6012347B"
   },
-  "Image 3": {
-    "Netsnoer": "INVULLEN",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN"
+  {
+    "bed": "Eleganza 1",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
   },
-  "Graciella": {
-    "Netsnoer": "INVULLEN",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN"
+  {
+    "bed": "Eleganza 1",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
   },
-  "Gracie": {
-    "Netsnoer": "INVULLEN",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "INVULLEN",
-    "Motor hoofdeinde": "INVULLEN",
-    "Motor voeteneinde": "INVULLEN"
+  {
+    "bed": "Eleganza 1",
+    "naam": "Netsnoer",
+    "nummer": "S6010582B"
   },
-  "Sentida 6": {
-    "Netsnoer": "01-009256",
-    "Besturingskast": "01-011621",
-    "Handbediening": "01-009540",
-    "Motor hoofdeinde": "01-01118",
-    "Motor voeteneinde": "01-01118"
+  {
+    "bed": "Eleganza 2",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
   },
-  "Sentida SC": {
-    "Netsnoer": "01-010819",
-    "Besturingskast": "INVULLEN",
-    "Handbediening": "01-011539",
-    "Motor hoofdeinde": "01-012365",
-    "Motor voeteneinde": "01-012365",
-    "Rugmotor": "01-012582",
-    "Beenmotor": "01-012367"
+  {
+    "bed": "Eleganza 2",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 2",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 2",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 2",
+    "naam": "Netsnoer",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 4",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 4",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 4",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 4",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 4",
+    "naam": "Netsnoer",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "Accu",
+    "nummer": "8214-3040C"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "ACP Paneel",
+    "nummer": "S601883-ND"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "Motor hoofdeinde Links",
+    "nummer": "S6018035"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "Motor hoofdeinde Rechts",
+    "nummer": "S6018034"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "Motor voeteneinde",
+    "nummer": "S6018048"
+  },
+  {
+    "bed": "Eleganza 5",
+    "naam": "Netsnoer",
+    "nummer": "S6008847F"
+  },
+  {
+    "bed": "Essenza 300",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Essenza 300",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Essenza 300",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Essenza 300",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Essenza 300",
+    "naam": "Netsnoer",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Gracie",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Gracie",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Gracie",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Gracie",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Gracie",
+    "naam": "Netsnoer",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Graciella",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Graciella",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Graciella",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Graciella",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Graciella",
+    "naam": "Netsnoer",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Image 3",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Image 3",
+    "naam": "Handbediening",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Image 3",
+    "naam": "Motor hoofdeinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Image 3",
+    "naam": "Motor voeteneinde",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Image 3",
+    "naam": "Netsnoer",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Multicare",
+    "naam": "Accu",
+    "nummer": "8214-3040C"
+  },
+  {
+    "bed": "Multicare",
+    "naam": "Handbediening",
+    "nummer": "S6012347B"
+  },
+  {
+    "bed": "Multicare",
+    "naam": "Motor hoofdeinde Links",
+    "nummer": "S6009490A-ND"
+  },
+  {
+    "bed": "Multicare",
+    "naam": "Motor hoofdeinde Rechts",
+    "nummer": "S6009491A-ND"
+  },
+  {
+    "bed": "Multicare",
+    "naam": "Motor voeteneinde",
+    "nummer": "S6009491A-ND"
+  },
+  {
+    "bed": "Multicare",
+    "naam": "Netsnoer",
+    "nummer": "S6008847C"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "Accu",
+    "nummer": "8214-3040C"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "ACP Paneel",
+    "nummer": "S6013312E"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "Handbediening",
+    "nummer": "S6013406"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "Motor hoofdeinde Links Kolom",
+    "nummer": "S6018034"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "Motor hoofdeinde Rechts Kolom",
+    "nummer": "S6018035"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "Motor voeteneinde Kolom",
+    "nummer": "S6018048"
+  },
+  {
+    "bed": "Multicare X",
+    "naam": "Netsnoer",
+    "nummer": "S6008847C"
+  },
+  {
+    "bed": "Sentida 6",
+    "naam": "Besturingskast",
+    "nummer": "01-011621"
+  },
+  {
+    "bed": "Sentida 6",
+    "naam": "Handbediening",
+    "nummer": "01-009540"
+  },
+  {
+    "bed": "Sentida 6",
+    "naam": "Motor hoofdeinde",
+    "nummer": "01-01118"
+  },
+  {
+    "bed": "Sentida 6",
+    "naam": "Motor voeteneinde",
+    "nummer": "01-01118"
+  },
+  {
+    "bed": "Sentida 6",
+    "naam": "Netsnoer",
+    "nummer": "01-009256"
+  },
+  {
+    "bed": "Sentida SC",
+    "naam": "Beenmotor",
+    "nummer": "01-012367"
+  },
+  {
+    "bed": "Sentida SC",
+    "naam": "Besturingskast",
+    "nummer": "INVULLEN"
+  },
+  {
+    "bed": "Sentida SC",
+    "naam": "Handbediening",
+    "nummer": "01-011539"
+  },
+  {
+    "bed": "Sentida SC",
+    "naam": "Motor hoofdeinde",
+    "nummer": "01-012365"
+  },
+  {
+    "bed": "Sentida SC",
+    "naam": "Motor voeteneinde",
+    "nummer": "01-012365"
+  },
+  {
+    "bed": "Sentida SC",
+    "naam": "Netsnoer",
+    "nummer": "01-010819"
+  },
+  {
+    "bed": "Sentida SC",
+    "naam": "Rugmotor",
+    "nummer": "01-012582"
   }
-}
-
+]
