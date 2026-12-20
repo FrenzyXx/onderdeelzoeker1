@@ -112,7 +112,7 @@
   {
     "bed": "Eleganza 5",
     "naam": "ACP Paneel",
-    "nummer": "S601883-ND"
+    "nummer": "S6019114"
   },
   {
     "bed": "Eleganza 5",
@@ -126,13 +126,13 @@
   },
   {
     "bed": "Eleganza 5",
-    "naam": "Motor hoofdeinde Links",
-    "nummer": "S6018035"
+    "naam": "Kolom hoofdeinde links",
+    "nummer": "S6018035-ND"
   },
   {
     "bed": "Eleganza 5",
-    "naam": "Motor hoofdeinde Rechts",
-    "nummer": "S6018034"
+    "naam": "Kolom hoofdeinde rechts",
+    "nummer": "S6018034-ND"
   },
   {
     "bed": "Eleganza 5",
@@ -347,7 +347,7 @@
   {
     "bed": "Sentida SC",
     "naam": "Besturingskast",
-    "nummer": "INVULLEN"
+    "nummer": "01-012917"
   },
   {
     "bed": "Sentida SC",
@@ -373,5 +373,15 @@
     "bed": "Sentida SC",
     "naam": "Rugmotor",
     "nummer": "01-012582"
+  },
+  {
+    "bed": "Sentida SC Ilco",
+    "naam": "controlbox",
+    "nummer": "01-012661"
+  },
+  {
+    "bed": "Virtuoso",
+    "naam": "Netsnoer",
+    "nummer": "S7000183A"
   }
 ]
