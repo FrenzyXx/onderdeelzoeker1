@@ -30,6 +30,8 @@
   .kopieer:active { background:#4F378B; }
   .leeg { color:var(--grijs); padding:8px 2px; }
   .tel { font-size:.8rem; color:var(--grijs); text-align:center; margin-top:24px; }
+  .kiesvraag { background:var(--vlak); border-radius:16px; padding:18px 16px; margin-bottom:16px; }
+  .kiesvraag p { margin:0; font-size:.95rem; color:var(--grijs); }
   #melding { position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(140%); background:#323232; color:#fff;
              padding:12px 20px; border-radius:24px; font-size:.95rem; transition:transform .22s ease; z-index:10; max-width:90vw; }
   #melding.toon { transform:translateX(-50%) translateY(0); }
@@ -43,12 +45,16 @@
     <label for="bed">Type bed</label>
     <select id="bed"></select>
   </div>
-  <div class="veld">
-    <label for="zoek">Zoek onderdeel (bijv. netsnoer)</label>
-    <input id="zoek" type="search" placeholder="Typ een onderdeel of nummer" autocomplete="off">
-    <button class="wis" id="wis" hidden>Wis</button>
+
+  <div id="vervolg" hidden>
+    <div class="veld">
+      <label for="zoek">Zoek onderdeel (bijv. netsnoer)</label>
+      <input id="zoek" type="search" placeholder="Typ een onderdeel of nummer" autocomplete="off">
+      <button class="wis" id="wis" hidden>Wis</button>
+    </div>
+    <div id="resultaten"></div>
   </div>
-  <div id="resultaten"></div>
+
   <p class="tel" id="tel"></p>
 </main>
 <div id="melding" role="status" aria-live="polite"></div>
@@ -61,6 +67,7 @@ const elZoek = document.getElementById("zoek");
 const elWis = document.getElementById("wis");
 const elRes = document.getElementById("resultaten");
 const elTel = document.getElementById("tel");
+const elVervolg = document.getElementById("vervolg");
 const elMelding = document.getElementById("melding");
 let meldingTimer;
 
@@ -88,16 +95,22 @@ async function kopieer(tekst){
   }
 }
 
+// Zolang er geen bed gekozen is, blijft de onderdelenlijst verborgen
 function toon(){
   const bed = elBed.value;
+  if (bed === "") {
+    elVervolg.hidden = true;
+    return;
+  }
+  elVervolg.hidden = false;
   const zoek = elZoek.value.trim().toLowerCase();
   elWis.hidden = zoek === "";
   const rijen = alles.filter(o =>
-    (bed === "" || o.bed === bed) &&
+    o.bed === bed &&
     (zoek === "" || o.naam.toLowerCase().includes(zoek) || o.nummer.toLowerCase().includes(zoek))
   );
   if (rijen.length === 0) {
-    elRes.innerHTML = '<p class="leeg">Geen onderdelen gevonden.</p>';
+    elRes.innerHTML = '<p class="leeg">Geen onderdelen gevonden voor dit bed.</p>';
     return;
   }
   elRes.innerHTML = "";
@@ -108,7 +121,7 @@ function toon(){
     tekst.className = "tekst";
     const meta = document.createElement("div");
     meta.className = "meta";
-    meta.textContent = o.naam + " · " + o.bed;
+    meta.textContent = o.naam;
     const nr = document.createElement("div");
     nr.className = "nr";
     nr.textContent = o.nummer;
@@ -129,21 +142,21 @@ async function start(){
     alles = await antwoord.json();
     if (!Array.isArray(alles)) throw new Error("geen lijst");
   } catch (e) {
+    elVervolg.hidden = false;
     elRes.innerHTML = '<p class="leeg">De onderdelenlijst kon niet geladen worden. Controleer of <b>' + BESTAND + '</b> naast deze pagina staat en of de JSON geldig is.</p>';
     return;
   }
   const bedden = [...new Set(alles.map(o => o.bed))].sort();
-  elBed.innerHTML = '<option value="">Alle bedtypes</option>' +
+  elBed.innerHTML = '<option value="">— Kies eerst een type bed —</option>' +
     bedden.map(b => '<option value="' + b.replace(/"/g,"&quot;") + '">' + b + '</option>').join("");
-  elTel.textContent = alles.length + " onderdelen · " + bedden.length + " bedtypes";
+  elTel.textContent = bedden.length + " bedtypes";
   toon();
 }
 
-elBed.addEventListener("change", toon);
+elBed.addEventListener("change", () => { elZoek.value = ""; toon(); });
 elZoek.addEventListener("input", toon);
 elWis.addEventListener("click", () => { elZoek.value = ""; toon(); elZoek.focus(); });
 start();
 </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"5a11dbdd0c3241f1ad5020fdefbeae31","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
