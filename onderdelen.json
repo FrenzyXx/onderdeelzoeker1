@@ -7,22 +7,12 @@
   {
     "bed": "Ave 2",
     "naam": "Handbediening",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Ave 2",
-    "naam": "Motor hoofdeinde",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Ave 2",
-    "naam": "Motor voeteneinde",
-    "nummer": "INVULLEN"
+    "nummer": "8212-4002"
   },
   {
     "bed": "Ave 2",
     "naam": "Netsnoer",
-    "nummer": "INVULLEN"
+    "nummer": "S6008847E"
   },
   {
     "bed": "Eleganza 1",
@@ -146,103 +136,23 @@
   },
   {
     "bed": "Essenza 300",
-    "naam": "Besturingskast",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Essenza 300",
     "naam": "Handbediening",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Essenza 300",
-    "naam": "Motor hoofdeinde",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Essenza 300",
-    "naam": "Motor voeteneinde",
-    "nummer": "INVULLEN"
+    "nummer": "S0000863A"
   },
   {
     "bed": "Essenza 300",
     "naam": "Netsnoer",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Gracie",
-    "naam": "Besturingskast",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Gracie",
-    "naam": "Handbediening",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Gracie",
-    "naam": "Motor hoofdeinde",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Gracie",
-    "naam": "Motor voeteneinde",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Gracie",
-    "naam": "Netsnoer",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Graciella",
-    "naam": "Besturingskast",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Graciella",
-    "naam": "Handbediening",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Graciella",
-    "naam": "Motor hoofdeinde",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Graciella",
-    "naam": "Motor voeteneinde",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Graciella",
-    "naam": "Netsnoer",
-    "nummer": "INVULLEN"
+    "nummer": "S6008847E"
   },
   {
     "bed": "Image 3",
-    "naam": "Besturingskast",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Image 3",
-    "naam": "Handbediening",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Image 3",
-    "naam": "Motor hoofdeinde",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Image 3",
-    "naam": "Motor voeteneinde",
-    "nummer": "INVULLEN"
+    "naam": "H/L Motoren",
+    "nummer": "S6016861B"
   },
   {
     "bed": "Image 3",
     "naam": "Netsnoer",
-    "nummer": "INVULLEN"
+    "nummer": "S6008847C"
   },
   {
     "bed": "Multicare",
@@ -286,11 +196,6 @@
   },
   {
     "bed": "Multicare X",
-    "naam": "Besturingskast",
-    "nummer": "INVULLEN"
-  },
-  {
-    "bed": "Multicare X",
     "naam": "Handbediening",
     "nummer": "S6013406"
   },
@@ -322,17 +227,17 @@
   {
     "bed": "Sentida 6",
     "naam": "Handbediening",
-    "nummer": "01-009540 of 01-009539"
+    "nummer": "01-009540"
   },
   {
     "bed": "Sentida 6",
     "naam": "Motor hoofdeinde",
-    "nummer": "01-011752"
+    "nummer": "01-01118"
   },
   {
     "bed": "Sentida 6",
     "naam": "Motor voeteneinde",
-    "nummer": "01-011752"
+    "nummer": "01-01118"
   },
   {
     "bed": "Sentida 6",
